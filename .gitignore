@@ -1,7 +1,108 @@
-# Build outputs
+# Gloria files
+gloriaTools/
+AGENTS.md
+CLAUDE.md
+
+# OS files
+.DS_Store
+.DS_Store?
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.idea/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Node.js / JavaScript / TypeScript
+node_modules/
+.npm/
+.pnpm-store/
+.npm-debug.log*
+.yarn/*
+!.yarn/patches/
+!.yarn/plugins/
+!.yarn/releases/
+!.yarn/versions/
+dist/
+
+# Rust / Tauri
+/target/
+src-tauri/target/
+src-tauri/gen/
+stage/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# .NET / C#
 bin/
 obj/
+*.pdb
+*.cache
+
+# C / C++ / CMake
 build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Java / Kotlin / Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.class
+*.jar
+*.war
+*.ear
+
+# Test and coverage output
+coverage/
+.nyc_output/
+
+# --- Repo-specific (kept by Brain) ---
 out/
 x64/
 x86/
@@ -9,58 +110,29 @@ Debug/
 Release/
 RelWithDebInfo/
 MinSizeRel/
-
-# CMake
-CMakeCache.txt
-CMakeFiles/
 CMakeUserPresets.json
 cmake_install.cmake
 install_manifest.txt
 CTestTestfile.cmake
 Testing/
 _deps/
-
-# Visual Studio & Rider & VS Code
-.vs/
-.idea/
-*.user
-*.suo
-*.sln.docstates
 *.vcxproj.filters
-*.log
 *.tlog
-*.pdb
 *.ilk
 *.exp
-*.lib
-*.obj
-*.exe
-*.dll
-
-# .NET / NuGet
 *.nupkg
 *.snupkg
 project.lock.json
 project.fragment.lock.json
 artifacts/
 TestResults/
-coverage/
-
-# SQLite local databases
 *.db
 *.db-shm
 *.db-wal
 *.sqlite
 *.sqlite3
-
-# Test disk images (never commit large binary images)
 *.img
 *.raw
 *.vhd
 *.vhdx
 *.dd
-
-# OS files
-Thumbs.db
-Desktop.ini
-.DS_Store
